@@ -46,3 +46,5 @@
 2026-11-22 | poppypop | Lila corre por bosque nocturno de flores (Gemini) | night_forest_run | content/2026-11-22/gem/lila_night_forest_run.mp4
 2026-11-22 | poppypop | Lila en mercado de flores con cadena de flores (Gemini) + musica Gemini Sunlight_on_the_Stems + gameplay sim iPhone cap.7 Capitan Cactus (pp_game.mov) | - | content/2026-11-22/daily_20261122_poppypop_es.mp4 (NO publicado aun)
 2026-11-23 Poppy Pop (IG DgFVOgsMCpV): escena bosque nocturno + mercado de flores (Lila), gameplay Cap.7 Capitan Cactus, musica Sunlight on the Stems; reel armado 22-nov y publicado 23-nov (no se reutilizo nada despues).
+2026-11-27 | kartwatchgp | piloto Ada (Gemini ada_a) + gameplay sim pip + musica Canyon_Sprint_at_Dusk | - | content/2026-11-27/daily_20261127_kartwatchgp_ada_en.mp4 (publicado IG 27-nov)
+2026-11-28 | poppypop | POV muñeca: foto Gemini wrist_green.jpg + gameplay sim reloj nivel 12 (pp_watch_s12.mov) + musica Gemini Morning_Petal_Hop | IG DgSUIGRBHf5 | content/2026-11-28/daily_20261128_poppypop_pov_es.mp4
