@@ -163,3 +163,16 @@ CAPTION IG (EN) orientado a seguidores: línea 1 = gancho + qué es; "👉 Follo
 TikTok: mismo texto con 4-5 hashtags (#retrogaming #emulator #iphonegaming #handheldgaming #ariagames). Comentario dev con link de App Store + pregunta ("Which button feels the most real? 👇").
 INTERACCIÓN: sumar a targets.md cuentas de retro gaming / setups handheld / iPhone gaming (1.000-200.000 seguidores, activas) y comentar con el mismo criterio de la sección 5.
 
+
+## 11. FÓRMULA VIRAL v3 (análisis 28-nov-2026) — REEMPLAZA a 4.2 donde contradiga
+Fuente: reel de bigshortmedia (busca un reel viral de tu nicho y haz el tuyo con ese formato) + búsqueda real en IG "apple watch game" (28-nov).
+Qué funciona en nuestro nicho: estebanns4252 juego retro en la muñeca, 58K likes (video POV real, nostalgia, pregunta en el caption); kolden2001 "Paint ... on Apple Watch · Part 1", 80K (POV, dedo tocando la pantalla, serie por partes); catsuka, lanzamiento indie, 11K; amelievonb "juego de la viborita en tu Apple Watch, te enseño a descargarlo", 3,6K (ES). Qué NO funciona: capturas planas, trailers y posts de estudios (1-20 likes).
+1. OUTLIERS cada lunes: IG explore/search/keyword ("apple watch game", "juegos apple watch", "watch games") + búsqueda de TikTok. Anota en content/outliers.md los 5 con más likes en relación con los seguidores del autor: gancho, formato, duración. Se copia el FORMATO, nunca el video, el audio ni el texto (resubir contenido ajeno = copyright, e IG baja el alcance de lo no original). Nunca nombrar juegos ni marcas de terceros en nuestros textos.
+2. FORMATO PRINCIPAL = POV DE MUÑECA: debe verse como un reloj real en una muñeca grabado con el celular, con NUESTRO juego en pantalla desde el segundo 0.
+   A (mejor): clips crudos grabados por Julio en content/pov/ (10-20 s).
+   B: clip de Gemini "handheld phone POV of a hand wearing an Apple Watch Ultra, the watch screen is solid pure green #00FF00, natural daylight, realistic" + gameplay real incrustado con: python3 _tools/pov_composite.py pov.mp4 gameplay.mp4 salida.mp4 [inicio_s] (probado 28-nov). Etiqueta IA ON. Revisar que la mano y el reloj se vean naturales; si no, regenerar.
+3. GANCHO: una línea grande arriba, curiosa o de reto: "Un campeonato de karts... en mi reloj", "Una copa entera sin frenar", "Mi reloj tiene un jefe final", "El juego más relajante de mi muñeca".
+4. SERIES "Parte 1, 2, 3...": retos con continuación (ej. "Día 1 intentando ganar la copa sin frenar"); terminar con "Parte 2 mañana". Las series hacen que sigan la cuenta.
+5. CAPTION: pregunta fácil ("¿Qué piloto eliges?") + "Comenta KART (STAR / POPPY / EMU) y te mando el link". Responder TODOS los comentarios con la palabra en < 2 h: respuesta pública corta y distinta + DM con ariagames.dev/go solo a quien escribió la palabra (máx. 30 DM/día, texto variado). Si la cuenta está restringida: solo respuesta pública.
+6. Duración 7-15 s, en loop (el final empalma con el inicio).
+7. Auto-DM: ManyChat (plan gratis, API oficial de Meta) cuando Julio lo conecte con su login. Alternativa open source: OpenReply (github.com/diwenne/openreply, MIT, API oficial) — requiere servidor y app de Meta. PROHIBIDO usar bots de follow/like/unfollow o comentarios automáticos (InstaPy, instabot y similares): rompen las reglas de Instagram; la cuenta ya estuvo restringida.
