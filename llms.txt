@@ -11,6 +11,11 @@
 - [ARIAemu](https://apps.apple.com/app/id6832322784): emulator for iPhone, iPad and Apple Watch.
 - [ARIAemu 3D](https://apps.apple.com/app/id6837978709): N64 and PSP emulator for iPhone and iPad.
 
+## Game pages (15 languages each: /es/, /pt/, /de/, /fr/, /it/, /nl/, /pl/, /tr/, /ja/, /ko/, /th/, /id/, /zh/, /zh-hant/)
+- [Kart Watch GP](https://ariagames.dev/kartwatchgp/)
+- [Star Ace : Watch Shooter](https://ariagames.dev/staracce/)
+- [Poppy Pop](https://ariagames.dev/poppypop/)
+
 ## Site
 - [Home](https://ariagames.dev/): catalog of games, available in 15 languages.
 - [All apps](https://ariagames.dev/apps/)
