@@ -207,3 +207,22 @@ Cuentas objetivo (targets.md y creators.md): creadores de EE.UU. de Apple Watch 
 
 ## 15. DATO TIKTOK (29-nov-2026)
 El mejor post de la marca es de TikTok: "Your Apple Watch can do THIS? 🚀" (STAR Ace, 24-oct) = 16K vistas / 572 likes; el resto 150-400 vistas. TikTok es el canal principal: publicar SIEMPRE ahí (sesión @ariagames.app) y programar con TikTok Studio ("Programación", etiqueta "Contenido generado por IA" ON). Reutilizar el gancho "Your Apple Watch can do THIS?" y su estructura (asombro + juego completo en la muñeca) en variantes con pov_variants.py, en todos los juegos.
+
+## 16. ARIA (presentadora IA) — match 100% EE.UU. (29-nov)
+- Cara fija: "Aria" (Gemini, pelo turquesa, capucha crema). Voz: edge-tts en-US-AvaNeural (gratis, +6%). Script: _tools/ en content/2026-11-29/aria/build_aria.py (Aria arriba, gameplay nuevo abajo, subtitulos PNG por cue, ffmpeg sin libass/drawtext).
+- Guion: gancho en 2 s ("Okay, wait. Your Apple Watch can do THIS?"), ingles coloquial de EE.UU., precio en USD ("one ninety-nine"), cierre "Comment POPPY/STAR/KART and I'll send you the link". Sin referencias a Chile. Etiqueta IA ON siempre (Aria es personaje IA).
+- Labios animados: SadTalker en Colab (cuaderno _aria_tmp/aria_lipsync.ipynb) pendiente de que Julio apruebe ejecutarlo; mientras tanto cara estatica con leve movimiento.
+- Publicar 12:30 / 19:00 ET. No reutilizar clips de gameplay. Borrar _aria_tmp del repo cuando termine.
+
+## 17. Analisis de mercado EE.UU. + casos de exito (29-nov)
+- Cal AI (~$30M 2025, 18 meses a $50M ARR): demo del producto visible en 3 s y entendible SIN audio en ~7 s; creadores en camara, estilo lo-fi nativo, no anuncio pulido; funnel ~500 DMs -> 50 respuestas -> 10 posts; creadores de nicho (lifestyle, estudiantes, tech), no solo fitness.
+- Stronger ($600K ARR): un formato ganador de 6 s repetido ~300 veces con micro-variantes (fondo, gancho, texto); sonido firma; fundadores en camara y rostro "algo crudo y autentico" gana a lo pulido; responder comentarios con video; estudiar formatos de otras industrias y adaptarlos.
+- Aplicado: host realista (Aria, mujer ~25-28, EE.UU.) para Poppy Pop/cozy; segundo host masculino ~25-30 para STAR Ace/emuladores; formato fijo "gancho 2 s + demo watch visible + CTA comentar" con micro-variantes; respuestas en video a cada comentario; sonido firma por juego. Copiar mecanica, NO identidad ni contenido de nadie.
+
+## 15. Visibilidad por plataforma (29-nov-2026)
+- IG: señales = tiempo de visualización, likes por alcance, sends por alcance; originalidad y recencia. Hashtags 3-4 (no suben alcance); palabras clave en caption y texto en pantalla; sin logos de otras apps; Trial Reels para probar ganchos; 6 h entre reels.
+- TikTok: gancho en 3 s, 8-15 s en loop, 2-3 palabras clave en caption + 3-5 hashtags; gancho "Your Apple Watch can do THIS?" rinde mejor; responder comentarios en la 1ª hora y fijar uno propio con pregunta.
+- Facebook: solo reel original nativo sin marca de agua, en página ARIAgames si existe (no crear páginas).
+- Caption: gancho con palabra clave + pregunta que invite a enviar a un amigo + Link in bio.
+- Comentarios en targets: <48 h, 1-2 frases concretas, sin links, cuentas 5K-100K de EE.UU.
+- Métricas: % vistas de no seguidores, sends, guardados, tiempo medio; repetir el ganador (3x promedio).
