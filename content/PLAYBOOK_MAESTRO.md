@@ -204,3 +204,6 @@ Por juego:
 - Kart Watch GP y STAR Ace → hombres 18-34 gamers + 25-40 nostálgicos de las consolas de los 90 (sin nombrar marcas). Ganchos de reto, velocidad, "nobody believes this runs on a watch".
 - ARIAemu / ARIAemu 3D → comunidad retro handheld 20-40.
 Cuentas objetivo (targets.md y creators.md): creadores de EE.UU. de Apple Watch tips, cozy games, retro handheld, iPhone gaming / App Store finds, tech lifestyle. 5K-50K seguidores, que publiquen al menos 2 veces por semana.
+
+## 15. DATO TIKTOK (29-nov-2026)
+El mejor post de la marca es de TikTok: "Your Apple Watch can do THIS? 🚀" (STAR Ace, 24-oct) = 16K vistas / 572 likes; el resto 150-400 vistas. TikTok es el canal principal: publicar SIEMPRE ahí (sesión @ariagames.app) y programar con TikTok Studio ("Programación", etiqueta "Contenido generado por IA" ON). Reutilizar el gancho "Your Apple Watch can do THIS?" y su estructura (asombro + juego completo en la muñeca) en variantes con pov_variants.py, en todos los juegos.
