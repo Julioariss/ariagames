@@ -228,5 +228,5 @@ El mejor post de la marca es de TikTok: "Your Apple Watch can do THIS? 🚀" (ST
 - Métricas: % vistas de no seguidores, sends, guardados, tiempo medio; repetir el ganador (3x promedio).
 
 ## 16. LinkedIn y conversión a compras (29-nov-2026)
-- LinkedIn (terceros, no confirmado por LinkedIn): comentarios, tiempo de lectura y velocidad en 30-60 min; carruseles 8-12 láminas; sin link en el cuerpo; 1-3 hashtags; perfil personal > página. Martes y jueves; borrador en content/linkedin_queue.md y aviso a Julio, sin publicar sin su OK. Emuladores no se promocionan.
+- LinkedIn (terceros, no confirmado por LinkedIn): comentarios, tiempo de lectura y velocidad en 30-60 min; carruseles 8-12 láminas; sin link en el cuerpo; 1-3 hashtags; perfil personal > página. Martes y jueves; borrador en content/linkedin_queue.md y aviso a Julio, sin publicar sin su OK. LinkedIn SOLO productividad (ARIAnotes, ARIAfiles); nada de juegos, emuladores, WorkCare ni Cachai.
 - Compras: CTA "Free on the App Store, link in bio"; palabra clave en comentarios → DM con enlace; medir toques al enlace y descargas en ASC (sesión de Julio) contra cada reel.
