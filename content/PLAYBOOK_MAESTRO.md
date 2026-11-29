@@ -226,3 +226,7 @@ El mejor post de la marca es de TikTok: "Your Apple Watch can do THIS? 🚀" (ST
 - Caption: gancho con palabra clave + pregunta que invite a enviar a un amigo + Link in bio.
 - Comentarios en targets: <48 h, 1-2 frases concretas, sin links, cuentas 5K-100K de EE.UU.
 - Métricas: % vistas de no seguidores, sends, guardados, tiempo medio; repetir el ganador (3x promedio).
+
+## 16. LinkedIn y conversión a compras (29-nov-2026)
+- LinkedIn (terceros, no confirmado por LinkedIn): comentarios, tiempo de lectura y velocidad en 30-60 min; carruseles 8-12 láminas; sin link en el cuerpo; 1-3 hashtags; perfil personal > página. Martes y jueves; borrador en content/linkedin_queue.md y aviso a Julio, sin publicar sin su OK. Emuladores no se promocionan.
+- Compras: CTA "Free on the App Store, link in bio"; palabra clave en comentarios → DM con enlace; medir toques al enlace y descargas en ASC (sesión de Julio) contra cada reel.
