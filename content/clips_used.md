@@ -48,3 +48,4 @@
 2026-11-23 Poppy Pop (IG DgFVOgsMCpV): escena bosque nocturno + mercado de flores (Lila), gameplay Cap.7 Capitan Cactus, musica Sunlight on the Stems; reel armado 22-nov y publicado 23-nov (no se reutilizo nada despues).
 2026-11-27 | kartwatchgp | piloto Ada (Gemini ada_a) + gameplay sim pip + musica Canyon_Sprint_at_Dusk | - | content/2026-11-27/daily_20261127_kartwatchgp_ada_en.mp4 (publicado IG 27-nov)
 2026-11-28 | poppypop | POV muñeca: foto Gemini wrist_green.jpg + gameplay sim reloj nivel 12 (pp_watch_s12.mov) + musica Gemini Morning_Petal_Hop | IG DgSUIGRBHf5 | content/2026-11-28/daily_20261128_poppypop_pov_es.mp4
+2026-11-29 | staracce | POV muñeca: foto Gemini wrist_green2.jpg + gameplay sim reloj sector 12 (w_s12.mov) + musica Gemini Starfighter_Last_Stand | NO publicado aun | content/2026-11-29/daily_20261129_staracce_pov_es.mp4

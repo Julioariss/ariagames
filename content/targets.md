@@ -3,14 +3,14 @@ Formato: red | cuenta | idioma | tema | última visita | última vez que comenta
 Semilla del 13-nov (cuentas con las que ya hubo contacto). Meta: llegar a 30 activas por red agregando 2 por día.
 
 ## Instagram
-IG | valencia.s7 | ES | dev chileno (juego de pelea) | 2026-11-18 | 2026-11-18 | no | activa
-IG | festigame | ES | evento gamer Chile 10-13 dic | 2026-11-28 | 2026-11-28 | no | activa
+IG | valencia.s7 | ES | dev chileno (juego de pelea) | 2026-11-29 | 2026-11-29 | no | activa
+IG | festigame | ES | evento gamer Chile 10-13 dic | 2026-11-29 | 2026-11-29 | no | activa
 IG | amelievonb | ES | tech / Apple Watch (200K, DM enviado 7-nov, sin respuesta) | 2026-11-21 | 2026-11-21 | no | activa
-IG | dugcanlift | EN | dev de juegos para Apple Watch | 2026-11-01 | 2026-11-01 | ? | por revisar
+IG | dugcanlift | EN | fitness (promociona apps propias; sin gaming reciente) | 2026-11-29 | 2026-11-01 | ? | baja prioridad
 IG | daisyyhoneyy | EN | cozy games | 2026-11-21 | 2026-11-21 | no | activa
 IG | x_wolf.r | ES | streamer gaming Chile (respondio 14-nov) | 2026-11-28 | 2026-11-28 | SI | activa
 
-IG | puinginmain | EN/ID | retro handheld reviews (nueva 23-nov) | 2026-11-23 | 2026-11-23 | no | activa
+IG | puinginmain | EN/ID | retro handheld reviews (nueva 23-nov; 29-nov ultimo post 4d, sin comentar) | 2026-11-29 | 2026-11-23 | no | activa
 IG | theaiskool | EN | AI + demos Apple Watch (nueva 23-nov) | 2026-11-23 | 2026-11-23 | no | activa
 IG | dorcsyy_livity | HU | Apple Watch lifestyle (nueva 23-nov, sin comentar) | 2026-11-23 | - | no | por revisar
 
