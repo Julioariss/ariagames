@@ -196,3 +196,11 @@ Julio: la mayoría de las descargas (App Store Connect) son de EE.UU. → todo s
 5. GANCHOS EN INGLÉS (probados en el nicho): "Can I beat level X without losing?", "POV: your wrist is a racetrack", "This game lives on my wrist", "Nobody believes this runs on an Apple Watch", "Part 1: ...", "Rate this boss 1-10". Una línea, curiosidad o reto, nada de logo al inicio.
 6. CTA de comentarios en inglés: "Comment POPPY / KART / STAR and I'll send you the link" + pregunta fácil.
 7. Lo que hacen Holo/Arcads y NO copiamos: avatares/actores IA presentados como personas reales, comprar vistas, pagar creadores por vista sin OK de Julio, varias cuentas nuevas en paralelo, contenido duplicado en masa.
+
+## 14. A QUIÉN APUNTAMOS (29-nov-2026) — define ganchos, cuentas objetivo y creadores
+Núcleo: adultos de EE.UU. de 18-34 con Apple Watch reciente (Kart pide Series 10+, STAR Ace Series 8+, Poppy Series 7+: dueños de relojes nuevos, con poder de compra). 15-17 = secundario: comparten y comentan mucho, pero compran poco (compras con permiso de los padres) y muchos tienen relojes antiguos. Nunca escribir DMs a creadores menores de edad.
+Por juego:
+- Poppy Pop → mujeres 18-34, comunidad "cozy games" (#cozygames, #cozygamer, #applewatchgames). Ganchos tiernos/relajantes, retos de nivel, jefes adorables.
+- Kart Watch GP y STAR Ace → hombres 18-34 gamers + 25-40 nostálgicos de las consolas de los 90 (sin nombrar marcas). Ganchos de reto, velocidad, "nobody believes this runs on a watch".
+- ARIAemu / ARIAemu 3D → comunidad retro handheld 20-40.
+Cuentas objetivo (targets.md y creators.md): creadores de EE.UU. de Apple Watch tips, cozy games, retro handheld, iPhone gaming / App Store finds, tech lifestyle. 5K-50K seguidores, que publiquen al menos 2 veces por semana.
