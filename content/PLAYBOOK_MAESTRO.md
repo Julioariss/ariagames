@@ -176,3 +176,13 @@ Qué funciona en nuestro nicho: estebanns4252 juego retro en la muñeca, 58K lik
 5. CAPTION: pregunta fácil ("¿Qué piloto eliges?") + "Comenta KART (STAR / POPPY / EMU) y te mando el link". Responder TODOS los comentarios con la palabra en < 2 h: respuesta pública corta y distinta + DM con ariagames.dev/go solo a quien escribió la palabra (máx. 30 DM/día, texto variado). Si la cuenta está restringida: solo respuesta pública.
 6. Duración 7-15 s, en loop (el final empalma con el inicio).
 7. Auto-DM: ManyChat (plan gratis, API oficial de Meta) cuando Julio lo conecte con su login. Alternativa open source: OpenReply (github.com/diwenne/openreply, MIT, API oficial) — requiere servidor y app de Meta. PROHIBIDO usar bots de follow/like/unfollow o comentarios automáticos (InstaPy, instabot y similares): rompen las reglas de Instagram; la cuenta ya estuvo restringida.
+
+## 12. PLAN SEGUIDORES (Julio aprobó "sí a todo", 29-nov-2026) — se suma a la sección 11
+Diagnóstico 29-nov: 67 seguidores / 622 seguidos; reels de 1-4 likes. Causas: proporción seguidos/seguidores, restricción reciente y mezcla de temas.
+1. SOLO JUEGOS en @ariagames.app: Poppy Pop, STAR Ace, Kart Watch GP y los emuladores ARIAemu / ARIAemu 3D. NUNCA publicar WorkCare, AriaNotes, ARIAfiles, Cachai, ARIAmouse ni otras apps aquí (29-nov se quitaron de la cuadrícula 6 posts de esas apps).
+2. 2 REELS AL DÍA en IG: uno normal y otro como "reel de prueba" (opción Trial: lo muestra primero a no seguidores) con otro gancho. Mismo archivo en TikTok SOLO si la sesión es @ariagames.app.
+3. DEJAR DE SEGUIR de a poco: máx. 20 por día, cuentas que no sean de Apple Watch / gaming / indie dev / creadores que nos respondieron, hasta llegar a ~150 seguidos. Nunca más de 20 en un día.
+4. CREADORES: 5 DM nuevos por día (máx.) a creadores de Apple Watch / gaming móvil / indie de 5K-50K seguidores, personalizados (mencionar un video concreto suyo), ofreciendo el juego completo gratis y un post colaborativo (Collab). Sin presión, sin links en el primer mensaje, sin copiar/pegar el mismo texto. Registrar en content/creators.md (cuenta, fecha, respuesta). Seguimiento único a los 4 días.
+5. PRIMEROS COMENTARIOS: cada corrida, buscar 3-5 reels de Apple Watch con < 6 h y buen ritmo de likes (explore/search/keyword "apple watch") y dejar un comentario genuino entre los primeros.
+6. SORTEO: pendiente de que Julio inicie sesión en App Store Connect para generar códigos (juego completo). Formato: "Sigue a @ariagames.app + comenta tu juego favorito; 10 ganadores", bases en el caption (fechas, cómo se elige, que Instagram no patrocina el sorteo), sin pedir dinero ni datos.
+7. Nunca comprar seguidores ni usar bots de follow/like.
