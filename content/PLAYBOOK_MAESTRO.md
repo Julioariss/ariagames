@@ -32,7 +32,7 @@ Fuente: content/APPS_STATUS.md (actualizado 13-nov). Antes de escribir una cifra
 ## 4. CONTENIDO: 1 reel al día (IG + TikTok, el mismo archivo)
 ### 4.1 Calendario
 Rotación Poppy Pop → STAR Ace → ARIAemu → Kart Watch GP → ARIAemu 3D (ver en cm_log cuál fue ayer). Nunca la misma app dos días seguidos. Si ARIAemu 3D aún no está a la venta (APPS_STATUS.md), su turno pasa a ARIAemu. Para los emuladores rige la sección 10 (reemplaza a 4.2-4.6 donde contradiga).
-Idioma del texto en pantalla y del caption: lunes a viernes en inglés; sábado y domingo en ESPAÑOL para Chile (con ubicación "Santiago, Chile" en IG), porque casi todos los compradores han sido chilenos.
+Idioma del texto en pantalla y del caption: INGLÉS TODOS LOS DÍAS (desde 29-nov el público principal es EE.UU.: ahí está la mayoría de las descargas en App Store Connect). Sin ubicación de Chile. Ver sección 13.
 Cada reel muestra una ESCENA o capítulo distinto del juego (otro mundo, otro jefe, otro piloto, otro modo). Revisar clips_used.md y no repetir escena ni gancho de los últimos 10 reels. Kart: rotar piloto (siguiente: Hazel).
 
 ### 4.2 Estructura obligatoria (15-30 s, 1080x1920, 30 fps)
@@ -186,3 +186,13 @@ Diagnóstico 29-nov: 67 seguidores / 622 seguidos; reels de 1-4 likes. Causas: p
 5. PRIMEROS COMENTARIOS: cada corrida, buscar 3-5 reels de Apple Watch con < 6 h y buen ritmo de likes (explore/search/keyword "apple watch") y dejar un comentario genuino entre los primeros.
 6. SORTEO: pendiente de que Julio inicie sesión en App Store Connect para generar códigos (juego completo). Formato: "Sigue a @ariagames.app + comenta tu juego favorito; 10 ganadores", bases en el caption (fechas, cómo se elige, que Instagram no patrocina el sorteo), sin pedir dinero ni datos.
 7. Nunca comprar seguidores ni usar bots de follow/like.
+
+## 13. PÚBLICO PRINCIPAL EE.UU. + INGENIERÍA INVERSA DE HOLO / ARCADS / APPS UGC (29-nov-2026)
+Julio: la mayoría de las descargas (App Store Connect) son de EE.UU. → todo se hace para público de EE.UU.
+1. INGLÉS SIEMPRE (texto en pantalla, caption, hashtags, comentarios a cuentas de EE.UU.). Gameplay grabado con la app en inglés: lanzar en el simulador con `-AppleLanguages "(en)" -AppleLocale en_US` para que el juego no muestre textos en español.
+2. HORARIO DE EE.UU.: preparar en la corrida de la mañana y PROGRAMAR la publicación en IG ("Programar contenido" en el paso del caption): reel A a las 12:30 ET (14:30 Chile) y reel B (reel de prueba) a las 19:00 ET (21:00 Chile). TikTok igual cuando la sesión sea @ariagames.app. (Chile UTC-3, ET UTC-5 en invierno de EE.UU.: 2 h menos.)
+3. GRABA 1 VEZ, PUBLICA N GANCHOS (lo que hacen las apps de UGC con IA): con `python3 _tools/pov_variants.py IMG GAMEPLAY MUSICA salida --hooks "A|B|C" --mid "..." --cta "Part 2 tomorrow" --tag "<Juego> on Apple Watch"` se generan variantes con el mismo cuerpo y distinto gancho/tramo de música. Publicar la mejor como reel normal y otra como reel de prueba; la que más retenga (ver Estadísticas a las 24 h) se itera. Nunca subir dos veces el mismo archivo.
+4. CARRUSELES / SLIDESHOWS (formato que más descargas da a apps en TikTok Photo Mode y carruseles de IG): 1 por semana mínimo, 5-8 láminas 1080x1350 con texto grande y una idea útil por lámina, última lámina con CTA ("Follow for Part 2" / "Free on the App Store, link in bio"). Optimizar para GUARDADOS y comentarios. Ideas: "5 things your Apple Watch can do that you didn't know" (la última: juegos), "Ranking every Poppy Pop boss", "Kart Watch GP racers ranked by speed".
+5. GANCHOS EN INGLÉS (probados en el nicho): "Can I beat level X without losing?", "POV: your wrist is a racetrack", "This game lives on my wrist", "Nobody believes this runs on an Apple Watch", "Part 1: ...", "Rate this boss 1-10". Una línea, curiosidad o reto, nada de logo al inicio.
+6. CTA de comentarios en inglés: "Comment POPPY / KART / STAR and I'll send you the link" + pregunta fácil.
+7. Lo que hacen Holo/Arcads y NO copiamos: avatares/actores IA presentados como personas reales, comprar vistas, pagar creadores por vista sin OK de Julio, varias cuentas nuevas en paralelo, contenido duplicado en masa.
