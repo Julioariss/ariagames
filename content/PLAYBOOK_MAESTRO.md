@@ -1,3 +1,4 @@
+> LEER SIEMPRE LAS SECCIONES 11-18 (formula viral, EE.UU., TikTok, ARIA).
 # PLAYBOOK MAESTRO ARIAgames v2 (13-nov-2026)
 Reemplaza al v1 (archivado en PLAYBOOK_v1_archivado.md; NO leerlo ni seguir PROMPT_*.md antiguos). Si algo aquí contradice otro archivo, manda este, salvo las cifras de las apps: esas salen de content/APPS_STATUS.md.
 
@@ -230,3 +231,32 @@ El mejor post de la marca es de TikTok: "Your Apple Watch can do THIS? 🚀" (ST
 ## 16. LinkedIn y conversión a compras (29-nov-2026)
 - LinkedIn (terceros, no confirmado por LinkedIn): comentarios, tiempo de lectura y velocidad en 30-60 min; carruseles 8-12 láminas; sin link en el cuerpo; 1-3 hashtags; perfil personal > página. Martes y jueves; borrador en content/linkedin_queue.md y aviso a Julio, sin publicar sin su OK. LinkedIn SOLO productividad (ARIAnotes, ARIAfiles); nada de juegos, emuladores, WorkCare ni Cachai.
 - Compras: CTA "Free on the App Store, link in bio"; palabra clave en comentarios → DM con enlace; medir toques al enlace y descargas en ASC (sesión de Julio) contra cada reel.
+
+## 18. RUTINA ARIA (presentadora IA) — integrada a la tarea diaria (29-nov)
+- SIEMPRE LA MISMA PERSONA: Aria (foto canonica content/aria/ARIA_CANON.jpg, mujer realista ~28, pelo castaño ondulado, hoodie gris, audifonos). Presenta TODOS los juegos (Poppy Pop, STAR Ace, emuladores). Nunca otra cara: la repeticion crea conexion. (El presentador hombre queda descartado.)
+- FRECUENCIA: lunes, miercoles y viernes, 1 reel de Aria ADEMAS de los 2 reels POV diarios. Resto de dias solo POV. Si hay poco uso semanal (guard 75%), omitir Aria primero.
+- OBLIGATORIO: Aria debe MOVERSE y HABLAR con labios sincronizados. NO publicar versiones con foto estatica. Metodo: Gemini > + > Crear video, formato Vertical, subir ARIA_CANON.jpg como referencia (file input via find + file_upload desde ~/Downloads staged), prompt con el dialogo exacto entre comillas (Veo habla con labios sincronizados), clips de 8 s, 2 clips por reel; unir con ffmpeg + gameplay NUEVO + tarjeta final (content/aria/build_aria_template.py). Si Veo falla: avisar a Julio (no publicar foto fija).
+- GUION (ingles de EE.UU., 35-45 palabras, exacto): gancho 2 s "Okay, wait. Your Apple Watch can do THIS?" > que es el juego en 1 frase > 1 beneficio > "Free to download on the App Store" (precio: "In-App Purchases", NUNCA decir $1.99 ni serie minima; solo "Apple Watch") > "Comment POPPY/STAR/EMU and I'll send you the link!". Subtitulos grandes. Etiqueta IA ON siempre.
+- Julio revisa el primer video de cada formato antes de publicar; los siguientes con el mismo formato pueden publicarse solos.
+- REGLA JULIO (29-nov): videos de Aria / presentadores IA SOLO en Instagram y TikTok. NUNCA en LinkedIn ni en Facebook (FB share siempre OFF).
+- FORMATO MINI PODCAST (29-nov, en desarrollo): 2 presentadores fijos (Aria + presentador hombre, siempre los mismos; foto canonica duo en content/aria/) conversan 25-35 s sobre las apps: usos, desafios ("who beats level 12?"), promocion, respuestas a comentarios. Inspiracion de mecanica: duo hombre+mujer de canales tech grandes (energia alta, reacciones, gancho fuerte); NO copiar identidad ni contenido. Los videos de duo requieren revision de Julio la primera vez.
+- REGLA JULIO (29-nov): Aria y Max son AMIGOS (no pareja). Nunca abrazados, tomados de la mano ni en contacto; siempre con espacio entre ellos, tono de amigos que bromean. Foto canonica duo debe mostrar distancia (cada uno en un extremo del sillon o de pie con mesa de cafe en medio).
+- REDES para videos Aria/duo (29-nov, Julio): Instagram + TikTok + YouTube (Shorts y, cuando haya, videos largos). Canal YouTube = "canal tech" de ARIAgames (propuesta de valor): mini podcast de 2 amigos (Aria y Max) sobre tecnologia, Apple Watch, apps y juegos. Subtitulo de canal en la intro (ej. "ARIAgames Tech · Apple Watch games, apps & the tech behind them"). NUNCA LinkedIn ni Facebook. Crear/usar canal YouTube requiere que Julio confirme cuenta/nombre (no crear cuentas sin permiso).
+- REGLA CLAVE guiones: no mencionar precio fijo ni serie minima del Watch (STAR Ace corre en Series 8, Poppy en 7). Decir solo 'Apple Watch' y 'free to download'.
+
+## Hashtags (US, EN) — basados en volumen real de IG (medido 2026-11-29)
+MUERTOS (no usar): #applewatchgames (100+ posts), #applewatchapp (1K), #madewithswift (100+), #applewatchfaces (19K, otro tema)
+Volumen real IG: #applewatch 7.7M · #smartwatch 5.7M · #gamedev 3.6M · #indiegame 2.8M · #mobilegaming 2.7M · #retrogaming 6.9M · #appstore 1.4M · #indiegames 1.3M · #arcadegames 963K · #indiegamedev 949K · #cozygames 377K · #puzzlegames 228K · #applewatchultra 211K · #iosgames 203K · #watchos 72K · #spaceshooter 20.5K · #mobilegamingusa 16.9K · #iosgamesusa 14.5K · #appstoregames 15.2K
+Receta (10-11 por post): 2-3 gigantes + 4-5 medios (200K-1M) + 2-3 nicho (<100K) donde se puede ser top.
+STAR Ace: #applewatch #applewatchultra #watchos #iosgames #mobilegaming #indiegame #indiegamedev #gamedev #spaceshooter #arcadegames #smartwatch
+Poppy Pop: #applewatch #applewatchultra #watchos #cozygames #puzzlegames #iosgames #mobilegaming #indiegame #gamedev #smartwatch
+Ep. Aria&Max: #applewatch #applewatchultra #watchos #iosgames #mobilegaming #indiegame #gamedev #cozygames #puzzlegames #spaceshooter #smartwatch
+Etiquetas @: NO @apple ni marcas grandes (spam / insinúa respaldo). Sí creadores chicos cuando respondan.
+
+## 19. VENTAS Y DINERO (30-nov-2026) — se suma a todo lo anterior
+Meta: más descargas -> más compras -> más US$. Línea base (ASC 27-oct a 26-nov): 265 descargas, 3 compras, US$25,63; STAR Ace = 42% de las descargas. IG 30 d: 41 posts, 41-197 vistas, 0 guardados, 7 compartidos (detalle: Project claude/metricas_reels_ig_2026-11-30.md).
+1. Semana 30-nov a 3-dic (Cyber Week): STAR Ace Full Game a US$0,99 hasta el 3-dic. En esos días al menos 1 de los 2 reels diarios es STAR Ace con gancho de urgencia ("50% OFF, ends Dec 2") en texto en pantalla y caption, y historia diaria con sticker de link. El 3-dic quitar toda mención de la oferta (vuelve a US$1,99).
+2. Ajustes por métricas: gancho POV + pregunta, pero escena y clip distintos cada video (repetir el mismo reel con otro piloto bajó de ~160 a ~70 vistas); mezclar el gancho de Kart (alcance) con la historia de Poppy (retención); apps de utilidad abren con el problema en 3 s, no con funciones; CTA "mándaselo a quien chocaría primero" (medir compartidos) y no repetir "Comenta PALABRA" si no da comentarios.
+3. Reparto: ~60% STAR Ace (la que más descarga), 25% Kart, 15% Poppy/emuladores hasta que 1.2.8 esté publicada.
+4. Cada lunes anotar en growth_log: descargas e ingresos por app (ASC), compras in-app y reel que más sumó; el número final es US$ semanales vs. la base de US$25,63/mes. Si Windsor/Instagram está disponible, sacar de ahí vistas, alcance, skip y compartidos por reel.
+5. Sin gasto: nada de anuncios ni herramientas de pago sin OK de Julio.

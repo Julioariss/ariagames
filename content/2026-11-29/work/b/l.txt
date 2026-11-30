@@ -1,0 +1,7 @@
+file '/Users/julioarisserey/Documents/Claude/Projects/ariagames/content/2026-11-29/work/b/kh_h_i.mp4'
+file '/Users/julioarisserey/Documents/Claude/Projects/ariagames/content/2026-11-29/work/b/kh_a0.mp4'
+file '/Users/julioarisserey/Documents/Claude/Projects/ariagames/content/2026-11-29/work/b/kh_a1.mp4'
+file '/Users/julioarisserey/Documents/Claude/Projects/ariagames/content/2026-11-29/work/b/kh_a2.mp4'
+file '/Users/julioarisserey/Documents/Claude/Projects/ariagames/content/2026-11-29/work/b/kh_g0.mp4'
+file '/Users/julioarisserey/Documents/Claude/Projects/ariagames/content/2026-11-29/work/b/kh_g1.mp4'
+file '/Users/julioarisserey/Documents/Claude/Projects/ariagames/content/2026-11-29/work/b/kh_e.mp4'

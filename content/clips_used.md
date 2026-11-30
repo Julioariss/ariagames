@@ -49,3 +49,5 @@
 2026-11-27 | kartwatchgp | piloto Ada (Gemini ada_a) + gameplay sim pip + musica Canyon_Sprint_at_Dusk | - | content/2026-11-27/daily_20261127_kartwatchgp_ada_en.mp4 (publicado IG 27-nov)
 2026-11-28 | poppypop | POV muñeca: foto Gemini wrist_green.jpg + gameplay sim reloj nivel 12 (pp_watch_s12.mov) + musica Gemini Morning_Petal_Hop | IG DgSUIGRBHf5 | content/2026-11-28/daily_20261128_poppypop_pov_es.mp4
 2026-11-29 | staracce | POV muñeca: foto Gemini wrist_green2.jpg + gameplay sim reloj sector 12 (w_s12.mov) + musica Gemini Starfighter_Last_Stand | NO publicado aun | content/2026-11-29/daily_20261129_staracce_pov_es.mp4
+2026-11-29 | kartwatchgp | piloto Hazel (Gemini hazel_a, canon desierto) + gameplay sim pip (2 cortes) + musica Gemini Chequered_Glory | - | content/2026-11-29/daily_20261129_kartwatchgp_hazel_en.mp4 (publicado IG 29-nov)
+2026-11-30 | staracce | Cyber Week POV: clip Gemini wrist_night_green.mp4 (azotea noche) + gameplay a_st9.mov + musica Starfighter_Last_Stand (compositor v2 con perspectiva) | pendiente OK de Julio | content/2026-11-30/staracce_cyberweek_pov_en.mp4
