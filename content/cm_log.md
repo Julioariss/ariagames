@@ -1,3 +1,7 @@
+# REGLA N°1 (Julio, 4-dic-2026): TODO video de juego debe verse FLUIDO y RÁPIDO
+- Antes de publicar: python3 _tools/fps_check.py <video> 30 (STAR Ace: 50). Si dice FALLA: NO publicar.
+- STAR Ace: grabar SOLO con ~/Developer/NovaStrike/build_out/video1/rec.sh (paso fijo SF_DBG_FIXDT, un simulador a la vez, 60 fps). La grabación vieja salía a 2,5 fps y Julio borró esos reels.
+
 
 ## 2026-11-01 POPPY IPHONE LANZAMIENTO
 Publicado trailer3 (31s) en IG Reel (https://www.instagram.com/reel/DfMcm4LBra0/, IA label ON, comentario dev puesto) y TikTok (en revision; falta comentario dev cuando sea publico).

@@ -1,3 +1,7 @@
+# REGLA N°1 (Julio, 4-dic-2026): TODO video de juego debe verse FLUIDO y RÁPIDO
+- Antes de publicar: python3 _tools/fps_check.py <video> 30 (STAR Ace: 50). Si dice FALLA: NO publicar.
+- STAR Ace: grabar SOLO con ~/Developer/NovaStrike/build_out/video1/rec.sh (paso fijo SF_DBG_FIXDT, un simulador a la vez, 60 fps). La grabación vieja salía a 2,5 fps y Julio borró esos reels.
+
 > LEER SIEMPRE LAS SECCIONES 11-18 (formula viral, EE.UU., TikTok, ARIA).
 # PLAYBOOK MAESTRO ARIAgames v2 (13-nov-2026)
 Reemplaza al v1 (archivado en PLAYBOOK_v1_archivado.md; NO leerlo ni seguir PROMPT_*.md antiguos). Si algo aquí contradice otro archivo, manda este, salvo las cifras de las apps: esas salen de content/APPS_STATUS.md.
