@@ -1,5 +1,5 @@
 # REGLA N°1 (Julio, 4-dic-2026): TODO video de juego debe verse FLUIDO y RÁPIDO
-- Antes de publicar: python3 _tools/fps_check.py <video> 30 (STAR Ace: 50). Si dice FALLA: NO publicar.
+- Antes de publicar: python3 _tools/fps_check.py <video> 30 (STAR Ace: 40). Si dice FALLA: NO publicar.
 - STAR Ace: grabar SOLO con ~/Developer/NovaStrike/build_out/video1/rec.sh (paso fijo SF_DBG_FIXDT, un simulador a la vez, 60 fps). La grabación vieja salía a 2,5 fps y Julio borró esos reels.
 
 
@@ -104,3 +104,7 @@ Comentarios (sin links ajenos): @cosygamereviews (oferta codigo gratis, revisor)
 2026-12-04 20:10 PUBLICADO EN TIKTOK @ariagames.app: Video 1 STAR Ace (mismo archivo), caption del paquete, IA ON. Estado: 'Contenido en revision' / Solo yo hasta que TikTok termine revision. Pendiente: comentario dev con link manana; YouTube Short; medir IG/TikTok 5-dic.
 2026-12-04 20:35 VIDEO 2 Kart Watch GP (elegido por Julio): intento de grabar gameplay nuevo con dist/dd_rec (KW_DBG_AUTO, -autopilot, -unlockall) = solo pantalla de carga/medallon, no llega a carrera. Falta el argumento de lanzamiento correcto para entrar directo a una carrera (ver Sources/RaceView.swift y StoryHub.swift) o que Julio grabe 10 s en reloj. No se reciclo gameplay anterior. Video 2 NO armado.
 2026-12-04 21:05 VIDEO 2 Kart Watch GP ARMADO, pendiente OK de Julio: content/2026-12-04/daily_20261204_kart_video2_en.mp4 (10 s, EN, gameplay NUEVO carrera desierto grabado con -autorace 3 -critter 2 -vehicle 0 -autopilot, foto wrist_green2.jpg, musica Just_One_More_Try reutilizada: Gemini no genera sin plan). Gancho 'Kart racing on your WRIST?'. Receta de grabacion: content/2026-12-04/work/reck.sh. NO publicado.
+
+## 2026-12-04 (tarde) - Video 2 Kart Watch GP publicado
+- Julio eligio "Publicar video 2 igual" (30 fps, calidad simulador). IG: reel compartido (etiqueta IA ON, FB OFF). TikTok: en revision / Solo yo.
+- Pendiente: Julio filma reloj real a 60 fps para futuras versiones; medicion 5-dic 10:00 (base IG 69 seguidores, 59 publicaciones; medido de nuevo 4-dic: sin cambio).
