@@ -126,3 +126,4 @@ Comentarios (sin links ajenos): @cosygamereviews (oferta codigo gratis, revisor)
 - IG: 69 seguidores (base 69, sin ganancia), 60 publicaciones. Reel STAR Ace video 1: 61 vistas.
 - TikTok: Kart video 2 publico, 449 vistas / 2 likes. STAR Ace (5-dic): 43 vistas.
 - Pendiente: metraje de reloj real a 60 fps (Julio); comentario dev con link en TikTok.
+2026-12-05 10:45 Corrida maestra: Settings/uso bloqueado en Chrome (seguir sin leer). SIN reel nuevo: sin gameplay >=20 fps disponible (regla mpdecimate de Julio) y el de hoy fue eliminado; pendiente metraje reloj real 60 fps. Sin 'MARKETING DIARIO OK'.
