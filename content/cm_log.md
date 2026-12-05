@@ -121,3 +121,8 @@ Comentarios (sin links ajenos): @cosygamereviews (oferta codigo gratis, revisor)
 2026-12-05 06:53 Facebook: no existe pagina de ARIAgames (solo 'Business Doctor', ajena a la marca) => omitido. Decision (sin preguntar): reel staracce_pov_en_v2 se deja publicado (regla: no borrar publicaciones); no se publican mas reels con gameplay de baja fps hasta regrabar. Sin 'MARKETING DIARIO OK' por no cumplir calidad.
 2026-12-05 06:59 ELIMINADO por orden de Julio: reel staracce_pov_en_v2 (fps ~13 reales) en IG y TikTok (ambos recuperables 30 dias). REGLA PERMANENTE de Julio ('siempre'): si una publicacion propia resulta mala (fps/calidad), borrarla sin preguntar. Esto reemplaza 'no borres publicaciones' SOLO para reels propios con problemas de fps/calidad. Antes de publicar: mpdecimate >=20 cuadros distintos/s.
 2026-12-05 06:59 AUDITORIA fps de reels de ayer: kart_gameplay_en 284 cuadros distintos/13.9 s = 20.5 fps OK; kart_video2_en 191/10 s = 19.1 fps (borderline, Julio lo eligio a sabiendas el 4-dic; NO borrado); Cachai (Gemini) no se encontro el mp4 en disco, sin verificar.
+
+## 2026-12-05 10:30 - Medicion
+- IG: 69 seguidores (base 69, sin ganancia), 60 publicaciones. Reel STAR Ace video 1: 61 vistas.
+- TikTok: Kart video 2 publico, 449 vistas / 2 likes. STAR Ace (5-dic): 43 vistas.
+- Pendiente: metraje de reloj real a 60 fps (Julio); comentario dev con link en TikTok.
