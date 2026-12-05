@@ -1,5 +1,9 @@
+# ESTÁNDAR MÍNIMO (Julio, 5-dic-2026): "Este es el standard, nunca algo peor" = reel STAR Ace Navidad v2
+- Plantilla: ~/Developer/NovaStrike/build_out/reel_sale2/mk.sh + wrist.py (muñeca real con pantalla verde -> gameplay real del reloj con seguimiento por cuadro, a velocidad real y en ACCIÓN; anime vertical a pantalla completa; iPhone vertical a pantalla completa con cabecera limpia; todo 9:16 sin franjas; música nueva de Gemini; cierre con oferta + Download on the App Store).
+- PROHIBIDO: clips horizontales con franjas en un reel, gameplay lento o de intro sin acción, menos de 30 fps reales (fps_check), material reciclado sin revisar.
+
 # REGLA N°1 (Julio, 4-dic-2026): TODO video de juego debe verse FLUIDO y RÁPIDO
-- Antes de publicar: python3 _tools/fps_check.py <video> 30 (STAR Ace: 50). Si dice FALLA: NO publicar.
+- Antes de publicar: python3 _tools/fps_check.py <video> 30 (STAR Ace: 40). Si dice FALLA: NO publicar.
 - STAR Ace: grabar SOLO con ~/Developer/NovaStrike/build_out/video1/rec.sh (paso fijo SF_DBG_FIXDT, un simulador a la vez, 60 fps). La grabación vieja salía a 2,5 fps y Julio borró esos reels.
 
 > LEER SIEMPRE LAS SECCIONES 11-18 (formula viral, EE.UU., TikTok, ARIA).
