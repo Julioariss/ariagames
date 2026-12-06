@@ -128,3 +128,4 @@ Comentarios (sin links ajenos): @cosygamereviews (oferta codigo gratis, revisor)
 - Pendiente: metraje de reloj real a 60 fps (Julio); comentario dev con link en TikTok.
 2026-12-05 10:45 Corrida maestra: Settings/uso bloqueado en Chrome (seguir sin leer). SIN reel nuevo: sin gameplay >=20 fps disponible (regla mpdecimate de Julio) y el de hoy fue eliminado; pendiente metraje reloj real 60 fps. Sin 'MARKETING DIARIO OK'.
 2026-12-06 Corrida maestra: Settings/uso bloqueado en Chrome (seguir sin leer). App del dia: ariaemu (Pip). SIN reel nuevo: no hay gameplay de ARIAemu grabado >=20 fps ni plantilla build_ariaemu; requiere grabar con ROM propia (Julio/Mac). Sin interaccion/DMs hoy. Sin 'MARKETING DIARIO OK'.
+2026-12-06 22:45 Reintento maestra: sin cambios. Uso/Settings bloqueado en Chrome. Sin reel EN nuevo >=20 fps (kart_gameplay_en ya publicado, 20.3 fps). ariaemu sin gameplay grabado; requiere ROM propia grabada en la Mac. Sin 'MARKETING DIARIO OK'.
