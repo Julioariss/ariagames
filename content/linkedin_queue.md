@@ -13,15 +13,13 @@ Quick question: what's the one thing you always forget to follow up on after a c
 
 (sin link; el link solo si lo piden en comentarios. Carrusel opcional 8-10 laminas: problema / 3 fallas de notas manuales / flujo grabar-resumir-asignar / resultado / pregunta)
 
-## 2026-12-08 (martes) - BORRADOR AriaNotes, LinkedIn + Facebook (perfil Julio). NO publicado, espera OK de Julio
-I used to lose my best ideas between meetings.
+## 2026-12-08 (martes) - ARIAnotes - BORRADOR, NO PUBLICADO (espera OK de Julio)
+I used to forget half of what was decided in a meeting by the next morning.
 
-A sketch on paper. A voice memo I never replayed. A photo of a whiteboard buried in my camera roll.
+Now my iPhone records the call and turns it into decisions, owners and deadlines. On-device, so nothing leaves my phone.
 
-So I built AriaNotes: one place to write, sketch and annotate PDFs on iPad and iPhone. No clutter. Free to try.
+The surprise: I stopped replaying recordings. I just read 5 lines and act.
 
-The surprise? I stopped "organizing" and just started capturing.
+What's the one meeting detail you always lose?
 
-What's the one place you trust with your ideas?
-
-#productivity #indiedev #notetaking
+#productivity #AI #indiedev
