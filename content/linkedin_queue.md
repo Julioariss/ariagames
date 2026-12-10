@@ -23,3 +23,14 @@ The surprise: I stopped replaying recordings. I just read 5 lines and act.
 What's the one meeting detail you always lose?
 
 #productivity #AI #indiedev
+
+## 2026-12-10 (jueves) - ARIAfiles - BORRADOR, NO PUBLICADO (espera OK de Julio)
+My iPhone Files app is where documents go to get lost.
+
+I wanted one place to open PDFs, zips and Office files without sending them to a cloud I don't control. So I built ARIAfiles: browse, preview and organize everything on-device.
+
+Biggest surprise: I stopped emailing files to myself just to open them.
+
+How do you find that one file from last month on your phone?
+
+#productivity #iPhone #indiedev
