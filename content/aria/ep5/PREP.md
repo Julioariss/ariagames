@@ -5,3 +5,4 @@ FALTA: clip1.mp4 (Veo, parque, ropa nueva, sin tocarse). Gemini "Crear video" es
 - 2026-12-13 07:23 Ep5: sigue faltando clip1 Veo + musica nueva (ver cm_log).
 - 2026-12-14 12:35 Ep5 clip1 Veo SOLICITADO en Gemini (chat https://gemini.google.com/app/36588c39187babdc, vertical, parque, Aria cardigan verde salvia / Max bomber azul marino). Falta: descargar clip1.mp4 a content/aria/ep5, musica NUEVA Gemini, montar con build_ep3.py como base, QA, OK de Julio.
 - 2026-12-14 19:50 Ep5: clip1.mp4 DESCARGADO (720x1280, 8 s, parque, Aria cardigan verde salvia / Max bomber azul marino; revisar fidelidad en QA). FALTA: musica NUEVA Gemini, montaje (base build_ep3.py), QA Explore, OK de Julio.
+- 2026-12-14 Ep5 publicado: montado (build_ep5.py, music2.mp3 Lemonade at Noon).
