@@ -34,3 +34,11 @@ Biggest surprise: I stopped emailing files to myself just to open them.
 How do you find that one file from last month on your phone?
 
 #productivity #iPhone #indiedev
+
+## 2026-12-15 (martes) - ARIAnotes - BORRADOR, NO PUBLICADO (espera OK de Julio)
+Most meeting notes die in a notebook nobody reopens.
+I built ARIAnotes to fix my own habit: record the call on my iPhone, get decisions, owners and deadlines back in minutes. All on-device.
+What changed: I send the follow-up before the next meeting starts, not two days later.
+What's the last action item you promised and forgot?
+#productivity #AI #meetings
+(sin link en el cuerpo; solo si lo piden en comentarios)
