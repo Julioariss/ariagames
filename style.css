@@ -168,3 +168,20 @@ nav a.gchip:hover{background:#fff;box-shadow:0 6px 18px -8px rgba(0,0,0,.35);tra
 
 .h h1{font-size:clamp(32px,4.4vw,56px);line-height:1;margin:8px 0 0;font-weight:900;font-style:italic;letter-spacing:-.04em}.h h1 em{color:var(--red)}
 .copy h1{font-size:clamp(34px,4.4vw,60px);line-height:.98;margin:10px 0 16px;font-weight:900;font-style:italic;letter-spacing:-.045em}.copy h1 em{color:var(--red)}
+
+/* ACCESIBILIDAD Y MOVIMIENTO (aplicado 17 dic 2026, guía Hallmark/anti-AI-slop) */
+:where(a,button,[role=button],input,select,textarea,summary):focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:10px;transition:none}
+.nav-cta,.btn,nav a{white-space:nowrap}
+.nav-cta{min-height:44px;display:inline-flex;align-items:center}
+.item:focus-visible,.card:focus-visible{outline-offset:-3px}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  #bgw{display:none}
+  .marq div{animation:none;transform:none;flex-wrap:wrap;width:auto;justify-content:center}
+  .rv{opacity:1;transform:none}
+  .slide.on .bg{animation:none;scale:1.02}
+  .watch,.aw,.cta svg.w{animation:none}
+  .aw .scr img.sh{animation:none}
+  .card:hover .art{transform:none}
+}
