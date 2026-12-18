@@ -52,3 +52,4 @@
 2026-11-29 | kartwatchgp | piloto Hazel (Gemini hazel_a, canon desierto) + gameplay sim pip (2 cortes) + musica Gemini Chequered_Glory | - | content/2026-11-29/daily_20261129_kartwatchgp_hazel_en.mp4 (publicado IG 29-nov)
 2026-11-30 | staracce | Cyber Week POV: clip Gemini wrist_night_green.mp4 (azotea noche) + gameplay a_st9.mov + musica Starfighter_Last_Stand (compositor v2 con perspectiva) | pendiente OK de Julio | content/2026-11-30/staracce_cyberweek_pov_en.mp4
 2026-11-30 | staracce | PUBLICADO en IG @ariagames.app (13:2x Chile, IA ON, FB OFF): Cyber Week POV, content/2026-11-30/staracce_cyberweek_ig.mp4. Medir lunes 7-dic: ASC descargas/ventas + Windsor IG vs semana previa.
+2026-12-18 | poppypop | cinematicas historia vid_boss44, vid_boss9, vid_boss50, vid_world9 (bundle) + gameplay pp_s5_en.mov + musica Just_One_More_Try | content/2026-12-18/daily_20261218_poppypop_golem_en.mp4
