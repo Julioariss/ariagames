@@ -42,3 +42,11 @@ What changed: I send the follow-up before the next meeting starts, not two days 
 What's the last action item you promised and forgot?
 #productivity #AI #meetings
 (sin link en el cuerpo; solo si lo piden en comentarios)
+
+## 2026-12-17 (jueves) - ARIAfiles - BORRADOR, NO PUBLICADO (espera OK de Julio)
+A client sent a contract as a zip, inside another zip.
+On a phone, that's a 10-minute detour.
+I built ARIAfiles so I can open zips, PDFs and Office files on my iPhone, preview them, annotate and move on. On-device, no upload.
+What's the most annoying file format you have to open on the go?
+#productivity #iPhone #indiedev
+(sin link en el cuerpo; solo si lo piden en comentarios)
