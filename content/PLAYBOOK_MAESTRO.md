@@ -85,6 +85,7 @@ Formato nuevo (plantilla que Julio no ha visto): enviar a Julio y esperar su OK 
 ### 4.7 Publicación
 - Archivo < 10 MB para subir desde la sesión: comprimir a ~2 Mbps, copiar a ~/Downloads y prepararlo con device_stage_files.
 - Instagram: Crear → Publicación → subir → en "Recortar" elegir 9:16 → portada con el personaje (no negra ni blanca) → caption → etiqueta de IA ON → Facebook OFF → Compartir. Después, comentario propio: "Dev here 👋 <juego> is free to try: https://apps.apple.com/app/id<ID>".
+- TikTok API (Composio, desde 21-dic-2026): cuenta alias "ariagames-app" (id tiktok_jar-ainoi, ARIAgames). NUNCA usar la cuenta "ariagames" (tiktok_butane-awave) = TikTok personal de Julio. Métricas diarias por TIKTOK_LIST_VIDEOS y TIKTOK_GET_USER_STATS (gratis, sin Chrome ni captcha). Publicar: probar TIKTOK_UPLOAD_VIDEO + TIKTOK_PUBLISH_VIDEO con privacy PUBLIC_TO_EVERYONE y etiqueta de IA si el esquema la admite; si falla (p. ej. unaudited_client / solo privado / inbox) o no hay campo de IA, publicar por TikTok Studio como abajo. Si TikTok Studio pide captcha: no tocarlo, publicar por API o dejarlo anotado.
 - TikTok Studio: subir → descripción → Mostrar más → "Contenido generado por IA" ON → Publicar. El comentario dev va al día siguiente (queda en revisión).
 - Caption: 1 frase con el gancho + 1 frase con qué es el juego (palabras que la gente busca: "space shooter", "match-3 puzzle", "kart racing", "Apple Watch game", "iPhone game") + "link in bio: ariagames.dev/go" + 3-5 hashtags específicos. Sin bloques de 30 hashtags.
 - Verificar que el reel aparece en el perfil. Anotar la escena y los clips usados en clips_used.md.
@@ -268,3 +269,6 @@ Meta: más descargas -> más compras -> más US$. Línea base (ASC 27-oct a 26-n
 3. Reparto: ~60% STAR Ace (la que más descarga), 25% Kart, 15% Poppy/emuladores hasta que 1.2.8 esté publicada.
 4. Cada lunes anotar en growth_log: descargas e ingresos por app (ASC), compras in-app y reel que más sumó; el número final es US$ semanales vs. la base de US$25,63/mes. Si Windsor/Instagram está disponible, sacar de ahí vistas, alcance, skip y compartidos por reel.
 5. Sin gasto: nada de anuncios ni herramientas de pago sin OK de Julio.
+
+## 20. Swipe del mes (21-dic-2026) — ganchos para la semana de Navidad
+Ver ~/.claude/instagram/swipe.md y claude/swipe_del_mes_2026-12-21.md. Usar: Poppy "Nobody at Christmas dinner noticed I was playing this"; Kart texto "Your wrist just became a racetrack" + CTA "Send this to your player 2"; STAR Ace "2000s handheld games, but on your wrist"; serie "3 cozy games that aren't on your phone, part N".
