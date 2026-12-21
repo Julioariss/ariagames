@@ -56,3 +56,4 @@
 2026-12-19 | kartwatchgp | pip_a 0.3s + neon 0.8s + ada_clouds 0.3s + kart_gameplay_en.mov 12.0s + k_a.mov 3.4s + musica kart_music (Pole Position Bound) | - | content/2026-12-19/daily_20261219_kartwatchgp_nobrakes_en.mp4
 2026-12-20 | staracce | Gemini cosmo_cockpit_hyperspace 1.0s, starfighter_vs_armada 3.0s, staracce_gem_slalom 2.0s + gameplay raw_bo6 @22, raw_bo10 @15, raw_bo4 @26 (2026-12-16/work) + musica Against_the_Armada | content/2026-12-20/daily_20261220_staracce_survive60_en.mp4
 - 2026-12-20 poppy_mix3d: pp_s3_en 0-10.8s; hook.jpg Gemini (2026-12-20/mix); watch3d Blender
+2026-12-21 | staracce | Gemini wrist_night_green + musica Starfighter_Last_Stand + Blender watch3d + star_smooth s12/s9/b4/b6 | content/2026-12-21/daily_20261221_staracce_mix3d_en.mp4
