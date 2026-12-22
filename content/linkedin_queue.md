@@ -50,3 +50,10 @@ I built ARIAfiles so I can open zips, PDFs and Office files on my iPhone, previe
 What's the most annoying file format you have to open on the go?
 #productivity #iPhone #indiedev
 (sin link en el cuerpo; solo si lo piden en comentarios)
+
+## 2026-12-22 (martes) - ARIAnotes - PUBLICADO (LinkedIn + Facebook perfil Julio, 07:35 Chile)
+I used to write the same message after every call: "Quick recap of what we agreed..." and half of it came from memory.
+So I built ARIAnotes. I record the call on my iPhone and get decisions, owners and deadlines back before I'm even out of the room. All on-device, nothing uploaded.
+The surprise: the recap stopped being a chore. It became a two-minute habit.
+What part of a meeting recap do you dread writing most?
+#productivity #AI #meetings
