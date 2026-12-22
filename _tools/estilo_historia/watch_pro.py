@@ -11,9 +11,9 @@ try:
     for d in p.devices: d.use = d.type == 'METAL'
     sc.cycles.device = 'GPU'
 except Exception as ex: print('CPU', ex)
-sc.cycles.samples = int(E('SPP', '48')); sc.cycles.use_denoising = True; sc.cycles.max_bounces = 6
+sc.cycles.samples = int(E('SPP', '48')); sc.cycles.use_denoising = True; sc.cycles.max_bounces = 4; sc.render.use_persistent_data = True; sc.cycles.adaptive_threshold = .04; sc.cycles.denoising_quality = E('DQ', 'HIGH')
 sc.render.resolution_x, sc.render.resolution_y = 1080, 1920; sc.render.resolution_percentage = int(E('PCT', '100'))
-sc.render.fps = 30; sc.frame_start, sc.frame_end = 1, FR; sc.render.film_transparent = True
+sc.render.fps = 30; sc.frame_start, sc.frame_end = int(E('F0', '1')), int(E('F1', str(FR))); sc.render.film_transparent = True
 sc.view_settings.view_transform = 'Standard'; sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = .35
 
 def mat(name, col, metal=0., rough=.4, **k):

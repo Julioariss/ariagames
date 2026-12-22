@@ -203,3 +203,4 @@ Comentarios (sin links ajenos): @cosygamereviews (oferta codigo gratis, revisor)
 - 2026-12-21 21:00 Julio: formato, colores, musica y voces no son correctos. Plantilla nueva _tools/estilo_historia; muestra STAR Ace en content/2026-12-22 PENDIENTE DE SU OK (no publicada).
 - 2026-12-21 21:05 Muestra v2 STAR Ace (un solo chiste, basada en 8 Shorts de 1,2M a 284M vistas): content/2026-12-22/STARAce_all_clear_v2.mp4 PENDIENTE DE OK DE JULIO (no publicada).
 - 2026-12-21 21:35 CONTENIDO OK (manual, estilo aprobado por Julio): STAR Ace just one little rock, 17,2 s, fps_check 30, sin voz, TODO material nuevo. IG https://www.instagram.com/ariagames.app/reel/DhOwWmWBpbU/ + YT https://youtube.com/shorts/GWGo1T6QEIY + TikTok @ariagames.app en revision (IA ON en los 3).
+- 2026-12-21 22:15 Reloj 3D oficial watch_pro.py aprobado por Julio; version del reel con reloj nuevo enviada, NO publicada (espera su decision de reemplazo).
