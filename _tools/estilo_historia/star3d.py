@@ -8,7 +8,7 @@ for eng in ('BLENDER_EEVEE_NEXT', 'BLENDER_EEVEE'):
         sc.render.engine = eng; break
     except Exception: pass
 sc.render.resolution_x, sc.render.resolution_y = 1080, 1920
-sc.render.fps = 30; sc.frame_start, sc.frame_end = 1, 95
+sc.render.fps = 30; sc.frame_start, sc.frame_end = 1, 72
 sc.render.film_transparent = True
 sc.view_settings.view_transform = 'Standard'
 
@@ -71,7 +71,7 @@ bpy.ops.object.camera_add(location=(0, 0, 2.55)); cam = bpy.context.object; sc.c
 cam.data.lens = 70
 
 r=math.radians
-for f,rot,loc in [(1,(-35,-60,24),(0.12,-0.2,0.25)),(8,(-14,16,-9),(0,-0.06,0.12)),(16,(-10,-6,3),(0,-0.09,0)),(48,(-6,9,-4),(0,-0.09,0.1)),(80,(-3,-4,2),(0,-0.09,0.28)),(95,(0,0,0),(0,0,1.45))]:
+for f,rot,loc in [(1,(-35,-60,24),(0.12,-0.2,0.25)),(8,(-14,16,-9),(0,-0.06,0.12)),(14,(-10,-6,3),(0,-0.09,0)),(34,(-6,9,-4),(0,-0.09,0.1)),(57,(-3,-4,2),(0,-0.09,0.28)),(72,(0,0,0),(0,0,1.45))]:
     root.rotation_euler=tuple(r(x) for x in rot); root.location=loc
     root.keyframe_insert('rotation_euler',frame=f); root.keyframe_insert('location',frame=f)
 sc.render.image_settings.file_format = 'PNG'; sc.render.image_settings.color_mode = 'RGBA'
