@@ -59,3 +59,4 @@
 2026-12-21 | staracce | Gemini wrist_night_green + musica Starfighter_Last_Stand + Blender watch3d + star_smooth s12/s9/b4/b6 | content/2026-12-21/daily_20261221_staracce_mix3d_en.mp4
 - 2026-12-21 STAR Ace just one little rock: gem n1 (gemini_generated_video_e6ad830a), n2 (gemini_generated_video_edd46ca9), Turbo_Hero_Chase.mp3, star_w_nuevo_s3 4.7-8.9s. USADOS: no reutilizar. Libre: star_w_nuevo_b7.
 2026-12-22 | kartwatchgp | Gemini n1 dragon Blaze (kart1222/n1.mp4) + gameplay kart_k3.mov | USADOS, no reutilizar | preparacion
+2026-12-22 | kartwatchgp | Gemini n1+n2 dragon Blaze (kart1222), musica Wacky_Piston_Rally, kart_k3 10.9-14.5s + Blender watch_pro | USADOS, no reutilizar | content/2026-12-22/kart/final.mp4
