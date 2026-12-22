@@ -85,7 +85,6 @@ for i in range(N):
     if n!='G' or k<12: put(fr,CAP,W/2,270)
     else: put(fr,CAP,W/2,270)
     if k<2 and n!='A': fr=cv2.addWeighted(fr,.45 if k==0 else .75,np.full_like(fr,255),.55 if k==0 else .25,0)
-    if n in 'ABCRF': put(fr,AI,W/2,1560)
     P.stdin.write(fr.tobytes())
 P.stdin.close(); P.wait()
 # ---- audio: musica desde su parte con energia, alineada al pulso + efectos
