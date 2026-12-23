@@ -1,11 +1,15 @@
 # ARIAgames
 
-> Independent games made in Chile, built only for Apple Watch. Designed from scratch for the Digital Crown, haptics and the watch screen. No ads, no accounts, no tracking.
+> Independent games made in Chile for Apple Watch. STAR Ace also runs on iPhone, and Poppy Pop also runs on iPhone and iPad. Free to download with a one-time In-App Purchase, no subscription.
 
 ## Games (App Store)
-- [Kart Watch GP](https://apps.apple.com/app/id6821168181): racing game for Apple Watch with original tracks, cups and racers, drift mini-turbos and nearby multiplayer.
-- [Star Ace : Watch Shooter](https://apps.apple.com/app/id6821445432): space rail shooter for Apple Watch with five worlds, five bosses and spoken wingman radio calls.
-- [Poppy Pop](https://apps.apple.com/app/id6821664713): puzzle game for Apple Watch.
+- [Kart Watch GP](https://apps.apple.com/app/id6821168181): kart racing for Apple Watch Series 8 or later. 18 tracks, 6 cups, 10 racers, time trials, online races on the same Wi-Fi or through Game Center.
+- [STAR Ace: Space Shooter](https://apps.apple.com/app/id6821445432): arcade rail shooter for Apple Watch and iPhone. Full story, bosses, versus and co-op for 2 to 4 pilots.
+- [Poppy Pop](https://apps.apple.com/app/id6821664713): flower match-3 puzzle for Apple Watch, iPhone and iPad. 50 chapters in 10 worlds and an endless mode.
+
+## Guides
+- [Apple Watch games by genre](https://ariagames.dev/guides/apple-watch-games/)
+- [Juegos para Apple Watch por género](https://ariagames.dev/es/guias/juegos-apple-watch/)
 
 ## Other apps
 - [ARIAemu](https://apps.apple.com/app/id6832322784): emulator for iPhone, iPad and Apple Watch.
@@ -13,7 +17,7 @@
 
 ## Game pages (15 languages each: /es/, /pt/, /de/, /fr/, /it/, /nl/, /pl/, /tr/, /ja/, /ko/, /th/, /id/, /zh/, /zh-hant/)
 - [Kart Watch GP](https://ariagames.dev/kartwatchgp/)
-- [Star Ace : Watch Shooter](https://ariagames.dev/staracce/)
+- [STAR Ace: Space Shooter](https://ariagames.dev/staracce/)
 - [Poppy Pop](https://ariagames.dev/poppypop/)
 
 ## Site
