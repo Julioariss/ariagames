@@ -60,3 +60,5 @@
 - 2026-12-21 STAR Ace just one little rock: gem n1 (gemini_generated_video_e6ad830a), n2 (gemini_generated_video_edd46ca9), Turbo_Hero_Chase.mp3, star_w_nuevo_s3 4.7-8.9s. USADOS: no reutilizar. Libre: star_w_nuevo_b7.
 2026-12-22 | kartwatchgp | Gemini n1 dragon Blaze (kart1222/n1.mp4) + gameplay kart_k3.mov | USADOS, no reutilizar | preparacion
 2026-12-22 | kartwatchgp | Gemini n1+n2 dragon Blaze (kart1222), musica Wacky_Piston_Rally, kart_k3 10.9-14.5s + Blender watch_pro | USADOS, no reutilizar | content/2026-12-22/kart/final.mp4
+2026-12-24 | poppypop | Gemini n1+n2 Lila tsunami de flores, musica Afternoon_of_Grand_Mischief, gameplay 1.5.0 (blocks/duel) + Blender watch_pro | USADOS, no reutilizar | content/2026-12-24/poppy/final.mp4
+2026-12-24 | staracce | Gemini n1+n2 Cosmo boton rojo (star1224), musica Gemini Intercept_Course, gameplay smooth_g1224_b8 8.0-12.0s (jefe 8 hielo; s5 grabado sin usar) + Blender watch_pro | USADOS, no reutilizar | content/2026-12-24/star/final.mp4
