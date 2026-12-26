@@ -62,3 +62,5 @@
 2026-12-22 | kartwatchgp | Gemini n1+n2 dragon Blaze (kart1222), musica Wacky_Piston_Rally, kart_k3 10.9-14.5s + Blender watch_pro | USADOS, no reutilizar | content/2026-12-22/kart/final.mp4
 2026-12-24 | poppypop | Gemini n1+n2 Lila tsunami de flores, musica Afternoon_of_Grand_Mischief, gameplay 1.5.0 (blocks/duel) + Blender watch_pro | USADOS, no reutilizar | content/2026-12-24/poppy/final.mp4
 2026-12-24 | staracce | Gemini n1+n2 Cosmo boton rojo (star1224), musica Gemini Intercept_Course, gameplay smooth_g1224_b8 8.0-12.0s (jefe 8 hielo; s5 grabado sin usar) + Blender watch_pro | USADOS, no reutilizar | content/2026-12-24/star/final.mp4
+2026-12-26 | poppypop | 4 minijuegos (egg2, slice1, bee1, quick1 de Gemini; egg1 descartado) + musicas The_Grand_Chase, Full_Tilt, Apex_Pursuit, Quick_Draw_at_the_Saloon + juego 1.5.9 + Blender phone_pro | USADOS, no reutilizar | content/2026-12-26/minis
+2026-12-26 | kartwatchgp | Gemini n1+n2 dragon Blaze (content/2026-12-26/kart), musica High_Noon_Lap, gameplay k12 (pista 12), Blender watch_pro | USADOS, no reutilizar | content/2026-12-26/kart/final.mp4
