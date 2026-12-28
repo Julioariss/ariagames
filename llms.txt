@@ -3,7 +3,7 @@
 > Independent games made in Chile for Apple Watch. STAR Ace and Poppy Pop also run on iPhone and iPad. Free to download with a one-time In-App Purchase, no subscription.
 
 ## Games (App Store)
-- [Kart Watch GP](https://apps.apple.com/app/id6821168181): kart racing for Apple Watch Series 8 or later. 18 tracks, 6 cups, 10 racers, time trials, online races on the same Wi-Fi or through Game Center.
+- [KartWatch World](https://apps.apple.com/app/id6821168181): 3D kart racing for iPhone, iPad and Apple Watch Series 8 or later. Free to start, one-time purchase for the rest. 19 tracks in 3D, 6 cups, 10 racers, time trials, online races on the same Wi-Fi or through Game Center.
 - [STAR Ace: Space Shooter](https://apps.apple.com/app/id6821445432): arcade rail shooter for Apple Watch, iPhone and iPad. Full story, ten bosses, versus and co-op for 2 to 4 pilots.
 - [Poppy Pop](https://apps.apple.com/app/id6821664713): flower puzzle for Apple Watch, iPhone and iPad. 50-chapter match-3 story in 10 worlds, Garden Blocks (flower block puzzle) and four 30-second minigames on Apple Watch, iPhone and iPad.
 
@@ -19,7 +19,7 @@
 - [ARIAemu 3D](https://apps.apple.com/app/id6837978709): N64 and PSP emulator for iPhone and iPad.
 
 ## Game pages (15 languages each: /es/, /pt/, /de/, /fr/, /it/, /nl/, /pl/, /tr/, /ja/, /ko/, /th/, /id/, /zh/, /zh-hant/)
-- [Kart Watch GP](https://ariagames.dev/kartwatchgp/)
+- [KartWatch World](https://ariagames.dev/kartwatchgp/)
 - [STAR Ace: Space Shooter](https://ariagames.dev/staracce/)
 - [Poppy Pop](https://ariagames.dev/poppypop/)
 
