@@ -104,7 +104,7 @@ dialog.md[open]{animation:pop .45s cubic-bezier(.2,.9,.2,1)}@keyframes pop{from{
 .ap-orbit img:nth-child(3){left:14%;bottom:6%;animation-delay:-3s}.ap-orbit img:nth-child(4){right:4%;bottom:16%;animation-delay:-4.5s}
 @keyframes apFloat{50%{transform:translateY(-14px) rotate(-3deg)}}@keyframes apSpin{to{transform:rotate(360deg)}}@keyframes apPulse{50%{transform:scale(1.08);opacity:.7}}
 /* quick download bar */
-.ap-quick{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0 10px}
+.ap-quick{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 10px}
 .ap-q{display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid var(--line);border-radius:22px;background:#fff;transition:.3s}
 .ap-q:hover{border-color:#f3b9bd;box-shadow:0 18px 40px -26px rgba(229,9,20,.5);transform:translateY(-3px)}
 .ap-q img{width:52px;height:52px;border-radius:12px;flex:none}
