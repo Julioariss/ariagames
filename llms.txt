@@ -5,7 +5,7 @@
 ## Games (App Store)
 - [Kart Watch GP](https://apps.apple.com/app/id6821168181): kart racing for Apple Watch Series 8 or later. 18 tracks, 6 cups, 10 racers, time trials, online races on the same Wi-Fi or through Game Center.
 - [STAR Ace: Space Shooter](https://apps.apple.com/app/id6821445432): arcade rail shooter for Apple Watch, iPhone and iPad. Full story, ten bosses, versus and co-op for 2 to 4 pilots.
-- [Poppy Pop](https://apps.apple.com/app/id6821664713): flower puzzle for Apple Watch, iPhone and iPad. 50-chapter match-3 story in 10 worlds, Garden Blocks (flower block puzzle) and four 30-second minigames on iPhone and iPad.
+- [Poppy Pop](https://apps.apple.com/app/id6821664713): flower puzzle for Apple Watch, iPhone and iPad. 50-chapter match-3 story in 10 worlds, Garden Blocks (flower block puzzle) and four 30-second minigames on Apple Watch, iPhone and iPad.
 
 ## Guides
 - [Apple Watch games by genre](https://ariagames.dev/guides/apple-watch-games/)
