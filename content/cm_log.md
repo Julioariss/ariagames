@@ -253,3 +253,15 @@ Comentarios (sin links ajenos): @cosygamereviews (oferta codigo gratis, revisor)
 
 2026-12-28 06:50 HOY LUNES 28-dic: el reel del dia es POPPY POP "4 minijuegos ahora en el Apple Watch" (content/2026-12-28/poppywatch/) y LO HACE Y PUBLICA EL CHAT PRINCIPAL en todas las redes, incluido Threads (Julio: comienza a promocionarlo en redes; agrega Threads). El AGENTE NO debe producir ni publicar otro video hoy. Brave Bee se corre a otro dia.
 2026-12-28 07:25 AGENTE 07h: sin produccion (nota 06:50: hoy el reel Poppy Pop lo hace el chat principal). Cubierto: mar 29-dic Cosmo, sab 2-ene one dev n.1 (programados). Hueco jue 31-dic: no verificado, la proxima corrida de jueves lo toma si nadie lo cubre; mar 5-ene Cosmo parte 2 sigue pendiente de producir.
+
+2026-12-28 07:30 MINIJUEGOS: Brave Bee pasa al mie 30-dic 13:10 (IG, TikTok, YouTube, Facebook, Pinterest y THREADS). Despues Garden Slash y Quick Bloom, uno por dia sin chocar con 31-dic, 2-ene y 5-ene. Los textos deben decir Apple Watch, iPhone and iPad. THREADS (@ariagames.app) es red nueva: cada reel nuevo se publica tambien ahi, a mano (threads.com, boton Nuevo hilo, texto propio + una pregunta).
+
+2026-12-28 09:30 JUEVES 31-dic: RESERVADO. El chat de Poppy Pop esta produciendo el episodio Aria y Ryan (content/2026-12-31/ariamax/) y lo programa el mismo. NO producir otro.
+
+2026-12-28 10:00 EPISODIO 31-dic LISTO Y PROGRAMADO, no producir otro: Aria y Ryan "One round before midnight" (2026-12-31/ariamax/final.mp4, 18,7 s). Nativo jue 31-dic 14:30 en Instagram y YouTube (MjWog-WgW_A); TikTok jue 31 14:30. MARCADOR DE TEMPORADA: ARIA 1 - 0 RYAN. Al salir: tambien Threads a mano, responder comentarios.
+
+2026-12-28 10:25 BRAVE BEE PROGRAMADO, no repetir: mie 30-dic 14:30 nativo en Instagram, YouTube y TikTok (bee v2, IA activada). Falta el mismo dia: Facebook pagina, Pinterest y Threads. Siguen Quick Bloom (vie 1-ene) y Garden Slash (dom 3 o lun 4-ene).
+2026-12-28 contactos juegos: 0 enviados (sin correos publicos verificables; TouchArcade cerrado, AppGamer solo formulario/pago). Sin respuestas en Gmail.
+
+2026-12-28 RESERVADO por el chat de Poppy Pop: Quick Bloom vie 1-ene 14:30 y Garden Slash dom 3-ene 14:30 (videos v2 ya listos). AUN NO PROGRAMADOS: Chrome sin conexion; se reintenta hoy 13:10. No producir otro esos dias.
+2026-12-28 14:25 AGENTE 14h: Chrome (extension Claude) SIN CONEXION; no se pudo verificar publicaciones de hoy (Poppy Pop 4 minijuegos), YouTube comentarios ni programar Quick Bloom (vie 1-ene) y Garden Slash (dom 3-ene). Revisar/ reiniciar Chrome con perfil Julio Aris Serey. Proxima corrida reintenta.
