@@ -1,9 +1,9 @@
 # Texto ampliado y preguntas frecuentes por juego (en, es). Fuente: ficha publica del App Store, 23-12-2026.
 # Al cambiar la ficha de un juego, actualizar aqui y correr seo_gen.py
-UI={'en':{'about':'About the game','how':'How it plays','faq':'Frequently asked questions','upd':'Updated December 23, 2026, from the current App Store listing.','guide':'Guide: Apple Watch games by genre'},
-    'es':{'about':'Sobre el juego','how':'Cómo se juega','faq':'Preguntas frecuentes','upd':'Actualizado el 23 de diciembre de 2026 según la ficha actual del App Store.','guide':'Guía: juegos para Apple Watch por género'}}
-PLAT={'kartwatchgp':['Apple Watch'],'staracce':['Apple Watch','iPhone'],'poppypop':['Apple Watch','iPhone','iPad']}
-OS={'kartwatchgp':'watchOS','staracce':'watchOS, iOS','poppypop':'watchOS, iOS, iPadOS'}
+UI={'en':{'about':'About the game','how':'How it plays','faq':'Frequently asked questions','upd':'Updated December 28, 2026, from the current App Store listing.','guide':'Guide: Apple Watch games by genre'},
+    'es':{'about':'Sobre el juego','how':'Cómo se juega','faq':'Preguntas frecuentes','upd':'Actualizado el 28 de diciembre de 2026 según la ficha actual del App Store.','guide':'Guía: juegos para Apple Watch por género'}}
+PLAT={'kartwatchgp':['Apple Watch'],'staracce':['Apple Watch','iPhone','iPad'],'poppypop':['Apple Watch','iPhone','iPad']}
+OS={'kartwatchgp':'watchOS','staracce':'watchOS, iOS, iPadOS','poppypop':'watchOS, iOS, iPadOS'}
 C={
 'kartwatchgp':{
  'en':{'title':'Kart Watch GP — Kart racing game for Apple Watch | ARIAgames',
@@ -29,32 +29,32 @@ C={
    ('¿Tiene anuncios o pide crear una cuenta?','No. No tiene anuncios y no necesitas crear una cuenta.'),
    ('¿Cómo se conduce un kart en un reloj?','Girando la Digital Crown o con los controles táctiles.')]}},
 'staracce':{
- 'en':{'title':'STAR Ace: Space Shooter — for Apple Watch and iPhone | ARIAgames',
-  'desc':'STAR Ace is an arcade space shooter for Apple Watch and iPhone with a full story, huge bosses, and versus and co-op for 2 to 4 pilots. Free · In-App Purchases.',
-  'about':['STAR Ace: Space Shooter is an arcade rail shooter for Apple Watch and iPhone. You fly with Cosmo, an otter pilot, through a full story of sectors and bosses, and then take on a second galaxy.',
-   'Its worlds include stormy seas, asteroid belts, a 3D magma tunnel, frozen nebulae and sky fortresses. The story is told with 2D anime cutscenes.'],
-  'how':['Drag to fly, hold to charge and lock on to up to 6 targets, then release to fire homing missiles.','Use barrel rolls, boost, bombs and elemental weapons: water, lightning, fire, ice and wind.','Fight huge bosses that lose parts as you damage them, each with its own attacks and music.','Replay any stage in Missions mode to beat your high score.','Play Versus or Co-op with 2 to 4 pilots, online with Game Center or on the same Wi-Fi.'],
+ 'en':{'title':'STAR Ace: Space Shooter — for Apple Watch, iPhone and iPad | ARIAgames',
+  'desc':'STAR Ace is an arcade space shooter for Apple Watch, iPhone and iPad with a full story, ten huge bosses, and versus and co-op for 2 to 4 pilots. Free · In-App Purchases.',
+  'about':['STAR Ace: Space Shooter is an arcade rail shooter for Apple Watch, iPhone and iPad. You fly with Cosmo, an otter pilot, through a full story of sectors and bosses, and then take on a second galaxy.',
+   'The first two sectors fly over open sea at sunset. Other worlds include stormy seas, asteroid belts, a 3D magma tunnel, frozen nebulae and sky fortresses. The story is told with 2D anime cutscenes.'],
+  'how':['Drag to fly, hold to charge and lock on to up to 6 targets, then release to fire homing missiles.','Use barrel rolls, boost, bombs and elemental weapons: water, lightning, fire, ice and wind.','Fight ten huge bosses that lose parts as you damage them, each with its own attacks and music.','Replay any stage in Missions mode to beat your high score.','Play Versus or Co-op with 2 to 4 pilots, online with Game Center or on the same Wi-Fi.'],
   'faq':[('Is there a space shooter for Apple Watch?','Yes. STAR Ace: Space Shooter is an arcade rail shooter that runs on Apple Watch, with Digital Crown support, and on iPhone.'),
    ('Can I play STAR Ace on iPhone too?','Yes. It runs on iPhone and Apple Watch, and your progress syncs between them through iCloud.'),
    ('Is STAR Ace free?','It is free to download, with a single one-time In-App Purchase that unlocks the full game.'),
    ('Does STAR Ace have multiplayer?','Yes. Versus and Co-op support 2 to 4 pilots, online with Game Center or on the same Wi-Fi.'),
    ('Does STAR Ace have a story?','Yes. It has a full story with Cosmo and his squadron, told with 2D anime cutscenes.')]},
- 'es':{'title':'STAR Ace: Space Shooter — para Apple Watch y iPhone | ARIAgames',
-  'desc':'STAR Ace es un juego de naves para Apple Watch y iPhone con historia completa, jefes enormes y modos versus y cooperativo de 2 a 4 pilotos. Gratis · In-App Purchases.',
-  'about':['STAR Ace: Space Shooter es un juego de naves arcade para Apple Watch y iPhone. Vuelas con Cosmo, una nutria piloto, en una historia completa de sectores y jefes, y después enfrentas una segunda galaxia.',
-   'Sus mundos incluyen mares tormentosos, cinturones de asteroides, un túnel de magma en 3D, nebulosas heladas y fortalezas en el cielo. La historia se cuenta con escenas de anime en 2D.'],
-  'how':['Arrastra para volar, mantén presionado para cargar y fijar hasta 6 objetivos, y suelta para lanzar misiles guiados.','Usa giros, turbo, bombas y armas elementales: agua, rayo, fuego, hielo y viento.','Enfrenta jefes enormes que pierden partes a medida que los dañas, cada uno con sus ataques y su música.','Repite cualquier etapa en el modo Misiones para superar tu puntaje.','Juega Versus o Cooperativo de 2 a 4 pilotos, online con Game Center o en el mismo Wi-Fi.'],
+ 'es':{'title':'STAR Ace: Space Shooter — para Apple Watch, iPhone y iPad | ARIAgames',
+  'desc':'STAR Ace es un juego de naves para Apple Watch, iPhone y iPad con historia completa, diez jefes enormes y modos versus y cooperativo de 2 a 4 pilotos. Gratis · In-App Purchases.',
+  'about':['STAR Ace: Space Shooter es un juego de naves arcade para Apple Watch, iPhone y iPad. Vuelas con Cosmo, una nutria piloto, en una historia completa de sectores y jefes, y después enfrentas una segunda galaxia.',
+   'Los dos primeros sectores vuelan sobre mar abierto al atardecer. Otros mundos incluyen mares tormentosos, cinturones de asteroides, un túnel de magma en 3D, nebulosas heladas y fortalezas en el cielo. La historia se cuenta con escenas de anime en 2D.'],
+  'how':['Arrastra para volar, mantén presionado para cargar y fijar hasta 6 objetivos, y suelta para lanzar misiles guiados.','Usa giros, turbo, bombas y armas elementales: agua, rayo, fuego, hielo y viento.','Enfrenta diez jefes enormes que pierden partes a medida que los dañas, cada uno con sus ataques y su música.','Repite cualquier etapa en el modo Misiones para superar tu puntaje.','Juega Versus o Cooperativo de 2 a 4 pilotos, online con Game Center o en el mismo Wi-Fi.'],
   'faq':[('¿Hay un juego de naves para Apple Watch?','Sí. STAR Ace: Space Shooter es un juego de naves arcade que funciona en Apple Watch, con soporte para la Digital Crown, y también en iPhone.'),
    ('¿Puedo jugar STAR Ace también en el iPhone?','Sí. Funciona en iPhone y Apple Watch, y tu progreso se sincroniza entre ambos por iCloud.'),
    ('¿STAR Ace es gratis?','La descarga es gratis y hay una sola compra dentro de la app que desbloquea el juego completo.'),
    ('¿STAR Ace tiene multijugador?','Sí. Los modos Versus y Cooperativo admiten de 2 a 4 pilotos, online con Game Center o en el mismo Wi-Fi.'),
    ('¿STAR Ace tiene historia?','Sí. Tiene una historia completa con Cosmo y su escuadrón, contada con escenas de anime en 2D.')]}},
 'poppypop':{
- 'en':{'title':'Poppy Pop — Flower match-3 puzzle for Apple Watch, iPhone and iPad | ARIAgames',
-  'desc':'Poppy Pop is a cozy flower match-3 puzzle game for Apple Watch, iPhone and iPad with 50 chapters and hand-painted art. Free · In-App Purchases.',
+ 'en':{'title':'Poppy Pop — Flower block puzzle and match-3 for Apple Watch, iPhone and iPad | ARIAgames',
+  'desc':'Poppy Pop is a cozy flower puzzle game for Apple Watch, iPhone and iPad: a 50-chapter match-3 story, flower blocks and 30-second minigames. Free · In-App Purchases.',
   'about':['Poppy Pop is a flower match-3 puzzle game for Apple Watch, iPhone and iPad. Swipe to match three or more flowers of the same color and pop them.',
    'Story mode has 50 chapters across 10 worlds, with bosses and a villain to beat. Every level is a storybook scene with crayon-and-watercolor art and an original soundtrack.'],
-  'how':['Swipe to match three or more flowers of the same color.','Follow the story through 10 worlds with dialogues, videos and bosses.','Keep playing in Endless mode after you finish the story.','Your progress syncs through iCloud across iPhone, iPad and Apple Watch.','Add the Poppy Pop complication to your watch face.'],
+  'how':['Swipe to match three or more flowers of the same color.','Follow the story through 10 worlds with dialogues, videos and bosses.','Garden Blocks: drag flower blocks onto the bed, fill rows or columns and watch them bloom. No timer, no lives.','Minigames on iPhone and iPad: Egg Rush, Garden Slash, Brave Bee and Quick Bloom, 30 seconds each against three rivals.','Versus: live duels for 2 to 4 players with Game Center or on the same Wi-Fi.','Your progress syncs through iCloud across iPhone, iPad and Apple Watch.','Add the Poppy Pop complication to your watch face.'],
   'faq':[('Is there a match-3 game for Apple Watch?','Yes. Poppy Pop is a flower match-3 puzzle that runs on Apple Watch, iPhone and iPad.'),
    ('What do I need to play Poppy Pop?','An Apple Watch with watchOS 11 or later, or an iPhone or iPad with iOS or iPadOS 16 or later.'),
    ('Is Poppy Pop free?','It is free to download, with one In-App Purchase that unlocks the full game forever. There is no subscription.'),

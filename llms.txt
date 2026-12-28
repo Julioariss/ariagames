@@ -1,11 +1,11 @@
 # ARIAgames
 
-> Independent games made in Chile for Apple Watch. STAR Ace also runs on iPhone, and Poppy Pop also runs on iPhone and iPad. Free to download with a one-time In-App Purchase, no subscription.
+> Independent games made in Chile for Apple Watch. STAR Ace and Poppy Pop also run on iPhone and iPad. Free to download with a one-time In-App Purchase, no subscription.
 
 ## Games (App Store)
 - [Kart Watch GP](https://apps.apple.com/app/id6821168181): kart racing for Apple Watch Series 8 or later. 18 tracks, 6 cups, 10 racers, time trials, online races on the same Wi-Fi or through Game Center.
-- [STAR Ace: Space Shooter](https://apps.apple.com/app/id6821445432): arcade rail shooter for Apple Watch and iPhone. Full story, bosses, versus and co-op for 2 to 4 pilots.
-- [Poppy Pop](https://apps.apple.com/app/id6821664713): flower match-3 puzzle for Apple Watch, iPhone and iPad. 50 chapters in 10 worlds and an endless mode.
+- [STAR Ace: Space Shooter](https://apps.apple.com/app/id6821445432): arcade rail shooter for Apple Watch, iPhone and iPad. Full story, ten bosses, versus and co-op for 2 to 4 pilots.
+- [Poppy Pop](https://apps.apple.com/app/id6821664713): flower puzzle for Apple Watch, iPhone and iPad. 50-chapter match-3 story in 10 worlds, Garden Blocks (flower block puzzle) and four 30-second minigames on iPhone and iPad.
 
 ## Guides
 - [Apple Watch games by genre](https://ariagames.dev/guides/apple-watch-games/)
@@ -13,6 +13,9 @@
 
 ## Other apps
 - [ARIAemu](https://apps.apple.com/app/id6832322784): emulator for iPhone, iPad and Apple Watch.
+- [AriaNotes](https://apps.apple.com/app/id6835120632): meeting transcription and minutes on device for iPhone, iPad and Apple Watch. Requires Apple Intelligence. Free with In-App Purchase.
+- [ARIA WorkCare](https://apps.apple.com/app/id6815043712): rest and wellbeing companion for work, iPhone and Apple Watch. Free. Not a medical device.
+- [Cachai Alerta](https://apps.apple.com/app/id6829466598): map and alerts for earthquakes, wildfires and storms in Chile. Free. Not an official emergency service.
 - [ARIAemu 3D](https://apps.apple.com/app/id6837978709): N64 and PSP emulator for iPhone and iPad.
 
 ## Game pages (15 languages each: /es/, /pt/, /de/, /fr/, /it/, /nl/, /pl/, /tr/, /ja/, /ko/, /th/, /id/, /zh/, /zh-hant/)
