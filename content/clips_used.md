@@ -64,3 +64,17 @@
 2026-12-24 | staracce | Gemini n1+n2 Cosmo boton rojo (star1224), musica Gemini Intercept_Course, gameplay smooth_g1224_b8 8.0-12.0s (jefe 8 hielo; s5 grabado sin usar) + Blender watch_pro | USADOS, no reutilizar | content/2026-12-24/star/final.mp4
 2026-12-26 | poppypop | 4 minijuegos (egg2, slice1, bee1, quick1 de Gemini; egg1 descartado) + musicas The_Grand_Chase, Full_Tilt, Apex_Pursuit, Quick_Draw_at_the_Saloon + juego 1.5.9 + Blender phone_pro | USADOS, no reutilizar | content/2026-12-26/minis
 2026-12-26 | kartwatchgp | Gemini n1+n2 dragon Blaze (content/2026-12-26/kart), musica High_Noon_Lap, gameplay k12 (pista 12), Blender watch_pro | USADOS, no reutilizar | content/2026-12-26/kart/final.mp4
+2026-12-26 | staracce | Gemini n1+n2 Cosmo nave vieja/hangar atardecer, musica Apex_Encounter, gameplay 177 vs 191 (sectores 1, 2, 6) + Blender phone_land | PUBLICADO EN 26-dic; ES programado 27-dic; no reutilizar | content/2026-12-26/star/before_now_en.mp4, antes_ahora_es.mp4
+2026-12-26 | staracce | Gemini Cosmo presentador c1 79933a72 + c2 7bf21d40, musica Final_Boss_Dash, gameplay e26_b9 4.4-7.6 y e26_s4 1-4.4, 5.9-7.9, 13.5-16.3 + Blender macro | USADOS, publicar 29-dic | content/2026-12-29/star/final.mp4
+
+- 2026-12-26 Poppy Pop minijuego EGG RUSH (minis/up_egg.mp4): PUBLICADO en YouTube, TikTok (en revision), Facebook ARIAgames y Pinterest. Instagram: 27-dic 13:10. USADO.
+
+- 2026-12-27 13:15 Poppy Pop EGG RUSH v2 (abre en accion, 13 s): PUBLICADO en Instagram DhdVHgPsM8B. USADO.
+
+2027-01-02 | staracce | gameplay smooth_g1224_b8 22.9-25.3 y 54.5-58.1, smooth_n1222_b9 4.2-6.7 (jefe viento viejo), smooth_e26_b9 10.4-13.4 y 24.6-26.8, smooth_e26_s4 16.6-19.2, musica del juego novastrike-bgm3 0-16 | USADOS | content/2027-01-02/star/final.mp4
+
+2026-12-28 | poppypop | 4 minijuegos en el reloj (sim, bot): raw_g0 16.4-18.8, raw_g1 9.9-12.3 y 26.8-30.5, raw_g2 20.5-22.9, raw_g3 23.9-26.5 + bgm_fever 20 s + reloj_frente verde correa rosa | USADOS | content/2026-12-28/poppywatch/final.mp4
+
+2026-12-31 | poppypop | Aria y Ryan: Gemini clip1 aee1b115 y clip2 3558404a (comedor de noche, fuegos), musica Midnight_Brass_Parade 17.1-35.9, reloj Blender repisas/azul, juego ny_g1b 2.3-4.7 y 12.0-14.0 y ny_g3a 24.9-27.8 | USADOS | content/2026-12-31/ariamax/final.mp4
+2027-01-04 | staracce | Gemini 14212780 (muneca en aeropuerto), musica Last_Life_Remaining, smooth_g1224_b8 0.4-7.3 y 61.4-63 (explosion), reloj Blender reloj_star | USADOS | content/2027-01-04/star/final.mp4
+2027-01-05 | staracce | Cosmo parte 2: Gemini c1 ec083d19 y c2 36682ecb (sala), musica Midnight_Pursuit, juego smooth_e29_b14 19.4-21.8 y 13.4-16.3, smooth_e29_s16 3.4-6.8 y 0-2.4, reloj macro neon magenta s16 | USADOS | content/2027-01-05/star/final.mp4
